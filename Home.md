@@ -1,1 +1,1 @@
-<img src="https://github.com/user-attachments/assets/5fc75c23-7f11-4dfd-a2b5-38b2960379a1" width="1000" alt="Bookshelf UML Diagram">
+<img width="2100" height="2168" alt="uml_project" width="1000" src="https://github.com/user-attachments/assets/33c2ff1d-df0f-4dc8-9a99-87245bb760ea" />
